@@ -1,5 +1,7 @@
 # Alex Cognitive Architecture
 
+![Alex Cognitive Architecture](./assets/banner-home.svg)
+
 > **The most advanced and trusted AI partner for any job.**
 
 Welcome to the Alex Cognitive Architecture Wiki — your comprehensive guide to working with Alex in VS Code.
