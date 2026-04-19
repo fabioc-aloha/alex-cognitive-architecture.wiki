@@ -12,6 +12,9 @@
 
 - [Chat Commands](User-Manual#chat-commands)
 - [Sidebar Panel](User-Manual#sidebar-panel)
+  - [Loop Tab](Loop-Tab)
+  - [Autopilot Tab](Autopilot)
+  - [Setup Tab](Setup-Tab)
 - [Agents](User-Manual#agents)
 - [Skills](User-Manual#skills)
 - [Memory System](User-Manual#memory-system)
@@ -30,8 +33,9 @@
 ### Help
 
 - [FAQ](FAQ)
+- [Migration: v7 → v8](Migration-v7-to-v8)
 - [Troubleshooting](FAQ#troubleshooting)
-- [GitHub Issues](https://github.com/fabioc-aloha/Alex_Plug_In/issues)
+- [GitHub Issues](https://github.com/fabioc-aloha/alex-cognitive-architecture/issues)
 
 ---
 

@@ -1,6 +1,6 @@
 # Wiki Source Files
 
-This folder contains the source files for the [Alex Cognitive Architecture Wiki](https://github.com/fabioc-aloha/Alex_Plug_In/wiki).
+This folder contains the source files for the [Alex Cognitive Architecture Wiki](https://github.com/fabioc-aloha/alex-cognitive-architecture/wiki).
 
 ## Contents
 
@@ -9,6 +9,9 @@ This folder contains the source files for the [Alex Cognitive Architecture Wiki]
 | `Home.md` | Wiki landing page |
 | `Getting-Started.md` | Installation and first-time setup |
 | `User-Manual.md` | Complete command and UI reference |
+| `Loop-Tab.md` | Loop tab — Creative Loop and guided workflows |
+| `Autopilot.md` | Autopilot tab — Automated recurring tasks |
+| `Setup-Tab.md` | Setup tab — Workspace config, brain health, memory |
 | `Heir-Project-Setup.md` | Configure Alex for your projects |
 | `FAQ.md` | Frequently asked questions |
 | `_Sidebar.md` | Navigation sidebar (GitHub Wiki special file) |
@@ -29,13 +32,13 @@ GitHub Wikis are stored in a separate git repository:
 
 ```bash
 # Clone the wiki repo
-git clone https://github.com/fabioc-aloha/Alex_Plug_In.wiki.git
+git clone https://github.com/fabioc-aloha/alex-cognitive-architecture.wiki.git
 
 # Copy wiki files
-cp -r wiki/* Alex_Plug_In.wiki/
+cp -r wiki/* alex-cognitive-architecture.wiki/
 
 # Push to wiki
-cd Alex_Plug_In.wiki
+cd alex-cognitive-architecture.wiki
 git add -A
 git commit -m "docs: Initialize wiki from source"
 git push
